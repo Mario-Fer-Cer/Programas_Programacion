@@ -7,25 +7,25 @@ public class Comparacion_de_numeros {
     public static void main (String[] args){
         // Vamos a crear el Scanner
         Scanner scan = new Scanner(System.in);
-        // Vamos a pedirle al usuario que nos ecriba 2 numeros
+        //Vamos a pedirle al usuario que nos ecriba 2 numeros
         System.out.println("Escribe el primer numero: ");
         int numero1 = scan.nextInt();
         System.out.println("Escribe el segundo numero: ");
         int numero2 = scan.nextInt();
-        // Vamos a empezar a comparar numeros
-        // Mayor que
+        //Vamos a empezar a comparar numeros
+        //Mayor que
         boolean mayorque = numero1 > numero2;
-        // Menor que
+        //Menor que
         boolean menorque = numero1 < numero2;
-        // igual
+        //igual
         boolean igual = numero1 == numero2;
-        // diferente
+        //diferente
         boolean diferente = numero1 != numero2;
-        // Mayor o igual
+        //Mayor o igual
         boolean mayorigual = numero1 >= numero2;
-        // Menor o igual
+        //Menor o igual
         boolean menorigual = numero1 <= numero2;
-        // Ahora solo falta mostrar los resultados por pantalla
+        //Ahora solo falta mostrar los resultados por pantalla
         System.out.print("¿" + numero1 + " Es mayor que " + numero2 + "?: " + mayorque +
                 "\n¿" + numero1 + " Es menor que " + numero2 + "?: " + menorque +
                 "\n¿" + numero1 + " Es igual que " + numero2 + "?: " + igual +

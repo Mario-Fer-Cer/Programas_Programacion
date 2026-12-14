@@ -7,7 +7,7 @@ F = C × 9/5 + 32
  */
 public class Conversión_de_temperaturas {
     public static void main (String[] args){
-        // Vamos a crear las variables
+        //Vamos a crear las variables
         double grados = 25;
         //Vamos a calcular la temperatura en Fahrenheit
         double fahrenheit = grados * 9 / 5 + 32;
